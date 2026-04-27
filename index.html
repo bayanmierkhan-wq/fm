@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            height: 80px;
+            width: 1540px;
+            background-color: white;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            margin-left: -10px;
+            margin-top: -10px;
+            display: flex;
+            gap: 50px;
+            font-weight:bold;
+            font-style: italic;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .header{
+            margin-left: 740px;
+            margin-top: 10px;
+            display: flex;
+            gap: 50px;
+        }
+        .pro{
+            background-color: oklch(50% 0.134 242.749);
+            color: white;
+            width: 50px;
+            height: 35px;
+            margin-top: 10px;
+            margin-left: -35px;
+            border-radius: 10px;
+        }
+        .pro p{
+            margin-left: 5px;
+            margin-top: 5px;
+        }
+        .menu{
+            display: flex;
+            gap: 60px;
+            font-weight: 500;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            width: 1540px;
+            margin-left: -10px;
+        }
+        .menu p{
+            display: flex;
+            gap: 100px;
+        }
+        .menu h1{
+            font-size: 20px;
+            margin-left: 45px;
+            margin-top: 15px;
+        }
+        .row{
+            display: flex;
+            gap: 60px;
+            margin-left: 630px;
+            margin-top: 5px;
+        }
+        .row span{
+            margin-top: 17px;
+            text-decoration: underline solid red;
+
+        }
+        .box1{
+            margin-left: 90px;
+            margin-top: 70px;
+            background-color: white;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            height: 300px;
+            width: 370px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 20px;
+        }
+        .work{
+            background-color: white;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            height: 30px;
+            width: 160px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box2{
+             margin-left: 90px;
+            margin-top: 70px;
+            background-color: white;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            height: 300px;
+            width: 337px;
+            display: flex;
+            flex-direction: column;
+            padding-left: 30px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 20px;
+        }
+        .box3{
+            margin-left: 90px;
+            margin-top: 70px;
+            background-color: white;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            height: 70px;
+            width: 337px;
+            border-radius: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 10px;
+            display: flex;
+            justify-content: start;
+            align-items: start;
+
+        }
+        .box3 h1{
+            margin-left: 40px;
+            padding-top: 10px;
+        }
+        .ekitext{
+            display: flex;
+            flex-direction: row;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 600;
+            margin-top: -800px;
+            margin-left: 500px;
+            gap: 50px;
+        }
+        .ekitext span{
+            margin-top: 16px;
+            color: royalblue;
+            margin-top: 17px;
+            text-decoration: underline solid royalblue;
+        }
+        .button{
+            background-color: oklch(51.4% 0.222 16.935);
+            color: white;
+            height: 40px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-style: italic;
+            font-weight: 600;
+            width: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            margin-left: 900px;
+            margin-top: -40px;
+        }
+        .box4{
+             margin-left: 500px;
+            margin-top: 70px;
+            background-color: white;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            height: 400px;
+            width: 600px;
+            border-radius: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .box4 p{
+            margin-left: 30px;
+            margin-top: 30px;
+        }
+        .box4 img{
+            margin-top: 40px;
+            margin-left: 30px;
+        }
+        .stachu{
+            margin-top: -65px;
+            font-weight: 300;
+            font-size: 13px;
+            margin-left: 100px;
+            line-height: 0.5;
+
+        }
+        .soz{
+            color: oklch(44.4% 0.011 73.639);
+            font-style: italic;
+            font-weight: 400;
+            margin-left: 350px;
+            margin-top: -60px;
+        }
+        .boxx4{
+            margin-left: 30px;
+            margin-top: 70px;
+            background-color: white;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            height: 100px;
+            width: 530px;
+            border-radius: 20px;
+        }
+        .boxx4 p{
+            font-weight: bold;
+            margin-top: -60px;
+            margin-left: 190px;
+        }
+        .box5{
+             margin-left: 90px;
+            margin-top: 70px;
+            background-color: #3E55A3;
+            color: white;
+            border: 1px solid oklch(92.3% 0.003 48.717);
+            height: 500px;
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            border-radius: 10px;
+            margin-left: 1150px;
+            margin-top: -530px;
+        }
+        .box5 h1{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 17px;
+            margin-left: 20px;
+            margin-top: 30px;
+        }
+        .box5 p{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 15px;
+            margin-left: 30px;
+        }
+        .boxx5{
+            background-color:#2A3470 ;
+            height: 100px;
+            width: 250px;
+            margin-left: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .boxx5 p{
+            margin-left: -15px;
+        }
+        .buttton{
+            background-color: white;
+            color: #3E55A3;
+            height: 40px;
+            width: 200px;
+            border-radius: 20px;
+            margin-left: 50px;
+            margin-top: 30px;
+
+        }
+        .buttton p{
+            margin-top: 6px;
+            margin-left: 45px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="fm.png" style="height: 70px; margin-top: 5px; margin-left: 20px;">
+        <div class="header">
+        <p>EXPLORE</p>
+        <p>FOR COMPANIES</p>
+        <p>UNLOCK</p>
+        <div class="pro">
+            <p>PRO</p>
+        </div>
+        </div>
+        
+    </header>
+    <div class="menu">
+        <h1>HOME</h1>
+
+        
+        <div class="row">
+            <span>Feeds</span>
+          <p>My learning paths</p>
+        <p>My challenges</p>
+        <p>My network</p>
+        <p>My bookmarks</p>  
+        </div>
+        
+    </div> 
+    
+    <div class="box1">
+        <img src="photo.png" style="height: 80px;">
+        <h1>zhansayatazhibaeva</h1>
+
+        <div class="work">
+           <p>Available for work</p>  
+        </div>
+       
+    </div>
+    <div class="box2">
+        <h1>Credits</h1>
+        <p>Design</p>
+        <p>Premium</p>
+        <p>AI report</p>
+    </div>
+    <div class="box3">
+        <h1>Followed tags</h1>
+    </div>
+
+    <div class="ekitext">
+        <span>My feed</span>
+        <p>Latest feedback</p>
+    </div>
+    <div class="button">
+        <p>SUBMIT A SOLUTION</p>
+    </div>
+
+    <div class="box4">
+        <p>You've also completed this challenge</p>
+        <img src="1.png" style="height: 60px;">
+        <div class="stachu">
+           <h3>Stachu</h3>
+        <h3>@stadsze</h3> 
+        </div>
+
+        <div class="soz">
+            <p>Submitted 3 minutes ago</p>
+        </div>
+        <div class="boxx4">
+            <img src="task.png" style="height: 90px; margin-top: 5px; margin-left: 25px;">
+
+            <p>four-card-feature-section</p>
+        </div>
+        
+    </div>
+
+    <div class="box5">
+        <h1>Take your skills to the text <br>level
+        </h1>
+        <p>AI-powered solution reviews </p>
+        <p>50+ portfolio-ready<br>premium projects </p>
+        <p>Professional Figma design <br>files </p>
+
+        <div class="boxx5">
+            <p>Special pricing for <br> Kazakhstan:Save 50% on<br>Pro! </p>
+        </div>
+        <div class="buttton">
+            <P>UPGRADE NOW</P>
+        </div>
+    </div>
+
+</body>
+</html>
